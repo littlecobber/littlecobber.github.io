@@ -17,6 +17,6 @@ authors:
 
 links:
   Project Page: https://pattgene.github.io/trackfish3d-projectpage/
-  Paper (Coming Soon): false
-  Code (Coming Soon): false
+  Paper: https://arxiv.org/abs/2609.38347
+  Code: https://github.com/pattgene/TrackFish3D
 ---
