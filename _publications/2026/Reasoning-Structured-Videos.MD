@@ -3,7 +3,7 @@ title: "Reasoning-Structured Videos: A Stratified Diagnostic Suite for Compositi
 date: 2026-12-04 00:01:00 +0800
 selected: true
 pub: "ICLR 2027 (Under Review)"
-cover: assets/images/covers/reasoning-structured-videos.webp
+video: assets/videos/reasoning-structured-videos-preview.mp4
 
 authors:
   - Zhongfei Qing
