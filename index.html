@@ -2,6 +2,7 @@
 layout: default
 title : Homepage
 navbar_name: Home
+body_class: home-page
 num_selected: 10
 ---
 {% include widgets/profile_card.html %}
@@ -12,7 +13,7 @@ num_selected: 10
 {% 
     include widgets/publication_card.html 
     publications=pubs limit=page.num_selected 
-    title='<i class="fas fa-star"></i> Selected Publications'
+    title='Selected Publications'
 %}
 
 {% include widgets/talks_service.html %}

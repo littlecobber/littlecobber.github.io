@@ -13,11 +13,11 @@
     <!-- <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lato-font/3.0.0/css/lato-font.min.css"> -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900&family=Raleway:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700;1,900{% if page.body_class == 'home-page' %}&amp;family=PT+Serif{% endif %}&amp;family=Raleway:ital,wght@0,300;0,400;0,500;1,300;1,400;1,500&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="assets/css/global.css?v={{ site.time | date: '%s' }}">
 </head>
 
-<body class="site-body" {{ page.body_attr }}>
+<body class="site-body{% if page.body_class %} {{ page.body_class | escape }}{% endif %}" {{ page.body_attr }}>
     {% include navbar.html %}
     <main class="site-main container">
         {{content}}
