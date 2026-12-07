@@ -17,7 +17,7 @@ authors:
   - Wenjia Wang
 
 links:
-  Project Page: https://mirod.ai/blog/mirohand-1-0
+  Project Page: https://mirod.ai/en/blog/mirohand-1-0
   Paper (Coming Soon): false
-  Code (Coming Soon): false
+  Code: https://github.com/miro-dynamics/mirohand
 ---
