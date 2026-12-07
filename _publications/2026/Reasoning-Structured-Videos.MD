@@ -6,8 +6,8 @@ pub: "ICLR 2027 (Under Review)"
 video: assets/videos/reasoning-structured-videos-preview.mp4
 
 authors:
-  - Zhongfei Qing
-  - Yifan Wu
+  - Zhongfei Qing*
+  - Yifan Wu*
   - Qiuzi Huang
   - Zhelun Shi
   - Wenjia Wang

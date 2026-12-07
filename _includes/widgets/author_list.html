@@ -20,7 +20,7 @@
         {%- assign name = key -%}
     {%- endif -%}
 
-    {%- if info['bold'] == true -%}
+    {%- if key == site.data.profile.primary_name or info['bold'] == true -%}
         {%- assign display_name = name | append: mark | prepend: "<strong>" | append: "</strong>" -%}
     {%- else -%}
         {%- assign display_name = name | append: mark -%}
@@ -37,5 +37,5 @@
 {%- endfor -%}
 
 {%- if has_eq_contrib == true -%}
-<mark>(* <i> equal contribution</i>)</mark>
+<small class="equal-contribution">(* equal contribution)</small>
 {%- endif -%}

@@ -1,8 +1,12 @@
 {% assign item = include.item %}
-{% assign first_author = item.authors[0] %}
+{% assign profile_name = site.data.profile.primary_name %}
+{% assign first_author = item.authors[0] | remove: "*" | strip %}
+{% assign equal_author = profile_name | append: "*" %}
 {% assign highlight_class = "" %}
-{% if first_author contains "Yifan Wu" %}
-    {% assign highlight_class = "publication-highlight" %}
+{% if first_author == profile_name %}
+    {% assign highlight_class = "publication-highlight publication-first-author" %}
+{% elsif item.authors[1] == equal_author %}
+    {% assign highlight_class = "publication-highlight publication-co-first-author" %}
 {% endif %}
 
 <article class="publication-item {{ highlight_class }}">
