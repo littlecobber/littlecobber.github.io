@@ -2,7 +2,7 @@
 title: "Reasoning-Structured Videos: A Stratified Diagnostic Suite for Compositional Consistency in World Models"
 date: 2026-12-04 00:01:00 +0800
 selected: true
-pub: "ICLR 2027 (Under Review)"
+pub: "ICLR 2027"
 video: assets/videos/reasoning-structured-videos-preview.mp4
 
 authors:
